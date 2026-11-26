@@ -19,6 +19,8 @@ Redis is used as a fast counter,
 
 INCR operation of Redis
 
+Kafka is durable, configurable retention policy
+
 
 With Redis, there is no issue related to concurrency
 

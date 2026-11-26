@@ -4,12 +4,23 @@ bulhead design pattern
 
 
 
+
+
 These are the best for system design ==
 https://bytebytego.com/courses/system-design-interview/scale-from-zero-to-millions-of-users
 
 https://algomaster.io/learn/system-design/what-is-caching
 
 https://www.hellointerview.com/learn/system-design/core-concepts/cap-theorem
+
+Redis is single threaded,
+
+Redis is used as a fast counter,
+
+INCR operation of Redis
+
+
+With Redis, there is no issue related to concurrency
 
 
 
